@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Strawberries",
+    "price": 4.99,
+    "category": "berries",
+    "image": "🍓",
+    "description": "Sweet and juicy",
+    "rating": 4.8,
+    "stock": 50
+  },
+  {
+    "id": 2,
+    "name": "Organic Bananas",
+    "price": 2.99,
+    "category": "tropical",
+    "image": "🍌",
+    "description": "Rich in potassium",
+    "rating": 4.6,
+    "stock": 75
+  },
+  {
+    "id": 3,
+    "name": "Crisp Apples",
+    "price": 3.99,
+    "category": "citrus",
+    "image": "🍎",
+    "description": "Fresh and crunchy",
+    "rating": 4.7,
+    "stock": 60
+  },
+  {
+    "id": 4,
+    "name": "Ripe Mangoes",
+    "price": 5.99,
+    "category": "tropical",
+    "image": "🥭",
+    "description": "Tropical sweetness",
+    "rating": 4.9,
+    "stock": 40
+  },
+  {
+    "id": 5,
+    "name": "Juicy Oranges",
+    "price": 4.49,
+    "category": "citrus",
+    "image": "🍊",
+    "description": "Vitamin C packed",
+    "rating": 4.5,
+    "stock": 65
+  },
+  {
+    "id": 6,
+    "name": "Fresh Watermelon",
+    "price": 6.99,
+    "category": "melons",
+    "image": "🍉",
+    "description": "Refreshing and sweet",
+    "rating": 4.7,
+    "stock": 30
+  },
+  {
+    "id": 7,
+    "name": "Blueberries",
+    "price": 5.49,
+    "category": "berries",
+    "image": "🫐",
+    "description": "Antioxidant rich",
+    "rating": 4.8,
+    "stock": 45
+  },
+  {
+    "id": 8,
+    "name": "Pineapple",
+    "price": 4.99,
+    "category": "tropical",
+    "image": "🍍",
+    "description": "Tropical delight",
+    "rating": 4.6,
+    "stock": 35
+  },
+  {
+    "id": 9,
+    "name": "Grapes",
+    "price": 3.99,
+    "category": "berries",
+    "image": "🍇",
+    "description": "Sweet clusters",
+    "rating": 4.5,
+    "stock": 55
+  },
+  {
+    "id": 10,
+    "name": "Peaches",
+    "price": 4.49,
+    "category": "stone",
+    "image": "🍑",
+    "description": "Soft and sweet",
+    "rating": 4.7,
+    "stock": 42
+  },
+  {
+    "id": 11,
+    "name": "Cherries",
+    "price": 6.49,
+    "category": "berries",
+    "image": "🍒",
+    "description": "Premium quality",
+    "rating": 4.9,
+    "stock": 38
+  },
+  {
+    "id": 12,
+    "name": "Kiwi",
+    "price": 3.49,
+    "category": "tropical",
+    "image": "🥝",
+    "description": "Tangy and fresh",
+    "rating": 4.4,
+    "stock": 50
+  }
+]
